@@ -1,5 +1,3 @@
-# CodeAlpha_CreditScoringModel
-Machine Learning Credit Scoring Model
 # CodeAlpha Credit Scoring Model
 
 Machine Learning model to predict whether a customer has Lower or Higher Credit Risk. Built as part of the CodeAlpha Machine Learning internship.
